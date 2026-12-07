@@ -31,7 +31,7 @@ The loader builds the entrypoint (`ClockWardenForge` or `ClockWardenNeoForge`), 
 
 ## Planned components
 
-The SPEC requirements map to these parts, added phase by phase:
+The SPEC requirements map to these parts, added as they are implemented:
 
 - Core: the counting rule (`DET-01`, `DET-02`), sliding windows of one-second buckets per position and per chunk keyed by packed longs in fastutil maps (`DET-05`, `DET-10`), the allow list and ignored chunks (`DET-07`, `DET-08`), incidents (`INC`, `DET-06`), alert cooldown and server-wide cap (`ALR-02`), the alert message model, the freeze and break decision (`ACT-03`, `ACT-04`), and the config reader (`CFG`).
 - Bands: hooks on block state changes in `LevelChunk.setBlockState`, on scheduled block ticks and neighbor updates, with random ticks left out; the freeze through `ServerLevel.shouldTickBlocksAt`; the break action with drops; markers sent as packets; permissions through the loader's `PermissionAPI`.
