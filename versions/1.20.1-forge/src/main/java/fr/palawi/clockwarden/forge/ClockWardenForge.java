@@ -15,7 +15,7 @@ public final class ClockWardenForge {
         String version = ModList.get()
                 .getModContainerById(ModInfo.MOD_ID)
                 .map(mod -> mod.getModInfo().getVersion().toString())
-                .orElseThrow();
+                .orElseThrow(() -> new IllegalStateException("No mod container for " + ModInfo.MOD_ID + "."));
         ClockWardenMod.init(version);
         LOGGER.info(ModInfo.loadedLine("forge", "1.20-1.20.1"));
     }
