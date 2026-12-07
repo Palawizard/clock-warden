@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.palawi.clockwarden.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["CommandsMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
