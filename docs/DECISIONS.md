@@ -4,7 +4,7 @@ Architecture decision records for Clock Warden. Each record has a status: Propos
 
 ## ADR-001: Stack and build layout
 
-Status: Proposed (2026-12-07).
+Status: Accepted (2026-12-08).
 
 Context: a server-side mod for Forge, NeoForge and Fabric over several Minecraft versions, by a solo maintainer who already ships other multi-version server mods with this layout.
 
@@ -28,7 +28,7 @@ Consequences: every Minecraft version needs its own band and smoke run; Fabric p
 
 ## ADR-002: Code shared with Chunk Quota is copied
 
-Status: Proposed (2026-12-07).
+Status: Accepted (2026-12-08).
 
 Context: Clock Warden and its sister mod [Chunk Quota](https://github.com/Palawizard/chunk-quota) (per-chunk entity and block limits) share incidents, alerts, teleport, markers, commands, permissions and config. Both must install alone or together.
 
